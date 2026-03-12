@@ -1,0 +1,19 @@
+{
+  "name": "johnlindquist",
+  "owner": {
+    "name": "John Lindquist"
+  },
+  "metadata": {
+    "description": "John Lindquist's Claude Code plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "doubt-gate",
+      "source": {
+        "source": "github",
+        "repo": "johnlindquist/plugin-doubt-gate"
+      },
+      "description": "Stop hook that detects uncertainty in assistant messages and instructs the agent to add verification before concluding"
+    }
+  ]
+}
